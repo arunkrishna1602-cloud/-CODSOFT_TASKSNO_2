@@ -20,7 +20,7 @@ Node.js 20+ and PostgreSQL 14+.
 4. Copy `.env.example` to `.env` and set your PostgreSQL password.
 5. Run `npx prisma generate`.
 6. Run `npx prisma migrate dev --name init`.
-7. Run `npm run dev` and visit http://localhost:3000.
+7. Run `npm run dev` and visit http://localhost:3003.
 
 ## API
 - GET/POST `/api/orders`
